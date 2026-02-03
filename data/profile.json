@@ -1,0 +1,26 @@
+{
+  "bio": {
+    "name": "John Doe",
+    "title": "Full-Stack Developer",
+    "summary": "Passionate software engineer with expertise in building scalable web applications and APIs. Experienced in Node.js, React, and cloud technologies."
+  },
+  "skills": [
+    "JavaScript",
+    "TypeScript",
+    "Node.js",
+    "Express.js",
+    "React",
+    "HTML/CSS",
+    "MongoDB",
+    "PostgreSQL",
+    "Git",
+    "Docker",
+    "AWS",
+    "RESTful APIs"
+  ],
+  "currentSprint": {
+    "goal": "Complete Open-Source Status API implementation with documentation and testing",
+    "deadline": "2026-02-10",
+    "status": "In Progress"
+  }
+}
